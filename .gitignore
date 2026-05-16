@@ -1,0 +1,9 @@
+
+out/*
+venv/
+.venv/
+*.pkl
+*.csv
+*.npy
+.DS_Store
+
